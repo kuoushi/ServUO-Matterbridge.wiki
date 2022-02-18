@@ -7,6 +7,10 @@ This script requires the following:
 1. The Refit library to handle the API calls.
 2. A working [matterbridge](https://github.com/42wim/matterbridge) installation to function.
 
+# Warning
+
+This script is **NOT** compatible with [ServUO-RconPacketHandlers](https://github.com/kuoushi/ServUO-RconPacketHandlers) at the present time. Please only use one or the other.
+
 # Installation
 
 ## ServUO
