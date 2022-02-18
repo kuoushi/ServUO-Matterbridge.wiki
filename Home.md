@@ -47,4 +47,4 @@ Recompile your ServUO server. It should now be ready to relay text to a working 
 ## matterbridge
 You will need to download the latest release of matterbridge, then create a `matterbridge.toml` file to tell it where to relay text.
 
-A sample `matterbridge.toml` file is included in this library, but you will need to change it to fit your needs. More information on matterbridge and setting up your own toml file can be found [here](https://github.com/42wim/matterbridge/wiki/How-to-create-your-config).
+A [sample matterbridge.toml file](https://github.com/kuoushi/ServUO-Matterbridge/blob/main/matterbridge.toml.sample) is included in this library, but you will need to change it to fit your needs. More information on matterbridge and setting up your own toml file can be found [here](https://github.com/42wim/matterbridge/wiki/How-to-create-your-config).
