@@ -19,6 +19,7 @@ Open the MatterbridgeConfig.cfg file and enter the relevant information, then sa
 Open your `Scripts/Scripts.csproj` file in Notepad, then add the following lines like below:
 
 Original:
+
       <PropertyGroup>
           <DefineConstants>NEWTIMERS;ServUO</DefineConstants>
       </PropertyGroup>
@@ -28,6 +29,7 @@ Original:
       </ItemGroup>
 
 New:
+
         <PropertyGroup>
             <DefineConstants>NEWTIMERS;ServUO</DefineConstants>
         </PropertyGroup>
