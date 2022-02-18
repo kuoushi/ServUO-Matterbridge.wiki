@@ -19,26 +19,26 @@ Open the MatterbridgeConfig.cfg file and enter the relevant information, then sa
 Open your `Scripts/Scripts.csproj` file in Notepad, then add the following lines like below:
 
 Original:
-    <PropertyGroup>
-      <DefineConstants>NEWTIMERS;ServUO</DefineConstants>
+      <PropertyGroup>
+          <DefineConstants>NEWTIMERS;ServUO</DefineConstants>
       </PropertyGroup>
-	
+  	
       <ItemGroup>
-        <ProjectReference Include="..\Server\Server.csproj" />
+          <ProjectReference Include="..\Server\Server.csproj" />
       </ItemGroup>
 
 New:
-      <PropertyGroup>
-        <DefineConstants>NEWTIMERS;ServUO</DefineConstants>
-      </PropertyGroup>
-  
-      <ItemGroup>
-        <PackageReference Include="Refit" Version="6.3.2" />
-      </ItemGroup>
-	
-      <ItemGroup>
-        <ProjectReference Include="..\Server\Server.csproj" />
-      </ItemGroup>
+        <PropertyGroup>
+            <DefineConstants>NEWTIMERS;ServUO</DefineConstants>
+        </PropertyGroup>
+    
+        <ItemGroup>
+            <PackageReference Include="Refit" Version="6.3.2" />
+        </ItemGroup>
+  	
+        <ItemGroup>
+            <ProjectReference Include="..\Server\Server.csproj" />
+        </ItemGroup>
 
 Recompile your ServUO server. It should now be ready to relay text to a working matterbridge instance.
 
