@@ -13,6 +13,8 @@ This script is **NOT** compatible with [ServUO-RconPacketHandlers](https://githu
 
 # Installation
 
+To install this script, you will need to install the appropriate scripts and requirements in your ServUO server, as well as set up a separate instance of Matterbridge. Read on for a quick overview of how to get this script going.
+
 ## ServUO
 Copy the following files to your `Scripts/Custom` folder.
 * Matterbridge.cs
