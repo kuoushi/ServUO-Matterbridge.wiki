@@ -20,7 +20,21 @@ Copy the following files to your `Scripts/Custom` folder.
 * Matterbridge.cs
 * MatterbridgeConfig.cfg
 
+### MatterbridgeConfig.cfg
+
 Open the MatterbridgeConfig.cfg file and enter the relevant information, then save.
+
+Some notes on the fields inside of this config file.
+
+#### TargetGateway
+
+The `TargetGateway` field is where you will set which Matterbridge gateways you'd like the server to send messages to. If you have more than one gateway, you can enter them all on this line separated by commas. Do not put any spaces around the commas.
+
+Ex.) Two Gateways (`servuo-gateway` & `servuo-log`)
+
+TargetGateway=servuo-gateway,servuo-log
+
+### Server Scripts
 
 Open your `Scripts/Scripts.csproj` file in Notepad, then add the following lines like below:
 
