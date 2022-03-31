@@ -7,10 +7,6 @@ This script requires the following:
 1. The Refit library to handle the API calls.
 2. A working [matterbridge](https://github.com/42wim/matterbridge) installation to function.
 
-# Warning
-
-This script is **NOT** compatible with [ServUO-RconPacketHandlers](https://github.com/kuoushi/ServUO-RconPacketHandlers) at the present time. Please only use one or the other.
-
 # Installation
 
 To install this script, you will need to install the appropriate scripts and requirements in your ServUO server, as well as set up a separate instance of Matterbridge. Read on for a quick overview of how to get this script going.
@@ -32,7 +28,11 @@ The `TargetGateway` field is where you will set which Matterbridge gateways you'
 
 Ex.) Two Gateways (`servuo-gateway` & `servuo-log`)
 
-TargetGateway=servuo-gateway,servuo-log
+`TargetGateway=servuo-gateway,servuo-log`
+
+#### MessageFormat
+
+This field will allow you to describe exactly how your message will look when it is sent to Matterbridge. 
 
 ### Server Scripts
 
